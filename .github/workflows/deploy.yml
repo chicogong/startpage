@@ -1,9 +1,9 @@
 name: Deploy to Cloudflare Pages
 
 on:
-  push:
-    branches:
-      - master
+  workflow_dispatch:
+  # NOTE: Cloudflare Pages project `startpage` was retired on 2026-12-12;
+  # kept manual-only so pushes do not deploy to an unlinked target.
 
 jobs:
   deploy:
